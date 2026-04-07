@@ -1,0 +1,315 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Public Sans', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #33323D;
+    background-color: #FAFAFA;
+}
+
+.container {
+    max-width: 1110px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.navbar {
+    padding: 40px 0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #33323D;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #5FB4A2;
+}
+
+.nav-links a.active {
+    color: #5FB4A2;
+}
+
+.hero-content {
+    position: relative;
+    margin-bottom: 150px;
+}
+
+.hero-image img {
+    width: 100%;
+    display: block;
+}
+
+.hero-text-box {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: #FAFAFA;
+    padding: 50px 50px 0 0;
+    max-width: 450px;
+}
+
+.hero-text-box h1 {
+    font-size: 45px;
+    line-height: 50px;
+    margin-bottom: 40px;
+    font-family: 'Ibarra Real Nova', serif;
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    background: #203A4C;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #5FB4A2;
+}
+
+.btn-icon {
+    background: rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-primary span {
+    padding: 0 35px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 120px;
+    align-items: center;
+    margin-bottom: 150px;
+}
+
+.profile-img img {
+    width: 100%;
+    display: block;
+}
+
+.about-info h2 {
+    font-family: 'Ibarra Real Nova', serif;
+    font-size: 40px;
+    margin: 30px 0;
+}
+
+.about-info p {
+    margin-bottom: 30px;
+    color: #33323D;
+    opacity: 0.8;
+}
+
+.btn-secondary {
+    display: inline-block;
+    border: 1px solid #33323D;
+    padding: 15px 30px;
+    text-decoration: none;
+    color: #33323D;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: #33323D;
+    color: white;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #dbdbdb;
+}
+
+.cta-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 150px;
+}
+
+.cta-content h2 {
+    font-family: 'Ibarra Real Nova', serif;
+    max-width: 350px;
+    font-size: 40px;
+}
+
+.cta-content .line {
+    flex-grow: 1;
+    height: 1px;
+    background: #dbdbdb;
+}
+
+.footer {
+    background: #33323D;
+    padding: 40px 0;
+    color: white;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.footer-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #5FB4A2;
+}
+
+.social-icons {
+    display: flex;
+    gap: 25px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #5FB4A2;
+}
+.burger {
+    display: none;
+    cursor: pointer;
+    z-index: 100;
+}
+
+.burger div {
+    width: 25px;
+    height: 3px;
+    background-color: #33323D;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        position: fixed;
+        right: 0;
+        top: 0;
+        height: 100vh;
+        width: 70%;
+        background: #33323D;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transform: translateX(100%); /* Dastlab yashirin */
+        transition: transform 0.5s ease;
+        z-index: 99;
+    }
+
+    .nav-links li {
+        list-style: none;
+    }
+
+    .nav-links a {
+        color: white;
+        font-size: 18px;
+        letter-spacing: 2px;
+        text-decoration: none;
+    }
+    
+    .nav-active {
+        transform: translateX(0) !important;
+    }
+
+    .burger {
+        display: block;
+        z-index: 100;
+    }
+}
+
+.nav-active {
+    transform: translateX(0%);
+}
+
+.toggle .line1 {
+    transform: rotate(-45deg) translate(-5px, 6px);
+}
+
+.toggle .line2 {
+    opacity: 0;
+}
+
+.toggle .line3 {
+    transform: rotate(45deg) translate(-5px, -6px);
+}
+
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .hero-text-box {
+        position: static;
+        padding: 40px 0;
+        max-width: 100%;
+    }
+    .cta-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .cta-content .line {
+        display: none;
+    }
+    .footer .container, .footer-left {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .footer-links {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+}
